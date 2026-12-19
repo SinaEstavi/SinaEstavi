@@ -2,11 +2,12 @@
 
 London-based founder and systems builder working on AI systems engineering, deterministic developer tooling, edge web architecture, and regulated-grade software infrastructure.
 
-- **Official profile & biography:** [sinaestavi.com](https://sinaestavi.com/)
+- **Official website & biography:** [sinaestavi.com](https://sinaestavi.com/)
 - **AI systems lab & research:** [sinaestavi.com/lab/](https://sinaestavi.com/lab/)
-- **Browser engineering tools (MIT):** [sinaestavi.com/lab/tools/](https://sinaestavi.com/lab/tools/)
+- **Browser engineering instruments (zero-backend, MIT):** [sinaestavi.com/lab/tools/](https://sinaestavi.com/lab/tools/)
 - **Systems audio & podcast:** [sinaestavi.com/podcast/](https://sinaestavi.com/podcast/) (EN) · [sinaestavi.com/fa/podcast/](https://sinaestavi.com/fa/podcast/) (FA)
 - **London speaking & briefings:** [sinaestavi.com/speaking/](https://sinaestavi.com/speaking/)
+- **Social & verified channels:** [X (EN) `@SinaEstavi`](https://x.com/SinaEstavi) · [X (FA) `@SinaEstaviFA`](https://x.com/SinaEstaviFA) · [YouTube (EN) `@SinaEstavi121`](https://www.youtube.com/@SinaEstavi121) · [YouTube (FA) `@SinaEstaviFa`](https://www.youtube.com/@SinaEstaviFa) · [LinkedIn](https://www.linkedin.com/in/sina-estavi-56642663)
 
 ---
 
@@ -14,13 +15,16 @@ London-based founder and systems builder working on AI systems engineering, dete
 
 Independent, zero-telemetry, MIT-licensed developer tools and browser-native engineering instruments designed to run locally in seconds with no API keys, no runtime dependencies, and no mandatory sign-ups.
 
-### Wave 1 MIT Developer Tools
-- **[SinaEstavi/leakveil](https://github.com/SinaEstavi/leakveil)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Offline `.env` read firewall, value-free key inspector (`leakveil keys` + `SKILL.md`), cross-harness guard hooks, and read-only forensic transcript secret auditor for Claude Code, Codex CLI, Gemini CLI, and Cursor. Companion learning kit at [sinaestavi.com/lab/leakveil/](https://sinaestavi.com/lab/leakveil/).
-- **[SinaEstavi/mcp-replay-ci](https://github.com/SinaEstavi/mcp-replay-ci)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Deterministic Model Context Protocol (`2025-11-25` + `--experimental-spec 2026-07-28`) Streamable-HTTP & `stdio` cassette recorder, pre-disk split-SSE secret redactor, and 6-fault transport chaos CI harness (`58/58` tests). Companion learning kit at [sinaestavi.com/lab/mcp-replay-ci/](https://sinaestavi.com/lab/mcp-replay-ci/).
-- **[SinaEstavi/model-abi-diff](https://github.com/SinaEstavi/model-abi-diff)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Offline static compatibility scanner with 64 dated provenance-backed heuristics diffing JSON Schemas, MCP tool manifests, and structured-output requests across OpenAI, Anthropic, and Google Gemini (`REJECT` / `SILENT_STRIP` / `UNKNOWN`, SARIF 2.1.0, DoS-hardened `62/62` tests). Companion learning kit at [sinaestavi.com/lab/model-abi-diff/](https://sinaestavi.com/lab/model-abi-diff/) and interactive browser lab at [sinaestavi.com/lab/tools/schema-validator/](https://sinaestavi.com/lab/tools/schema-validator/).
+### Flagship MIT Developer Tools
+- **[SinaEstavi/cloneveil](https://github.com/SinaEstavi/cloneveil)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Offline pre-flight quarantine scanner for untrusted repositories before opening them with AI coding agents, plus an RTL/Persian/emoji-safe invisible-Unicode diff engine (`30` rules, `81/81` tests, `27/27` benign multilingual fixtures clean). Companion hub at [sinaestavi.com/lab/cloneveil/](https://sinaestavi.com/lab/cloneveil/) and browser tool at [sinaestavi.com/lab/tools/unicode-diff/](https://sinaestavi.com/lab/tools/unicode-diff/).
+- **[SinaEstavi/kvbreak](https://github.com/SinaEstavi/kvbreak)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Privacy-first offline prompt-cache breakpoint and observed-vs-estimated cost-leak linter for Anthropic, OpenAI, and Google Gemini (`17` rules, `66/66` tests, zero prompt echo by default). Companion hub at [sinaestavi.com/lab/kvbreak/](https://sinaestavi.com/lab/kvbreak/) and browser tool at [sinaestavi.com/lab/tools/cache-diff/](https://sinaestavi.com/lab/tools/cache-diff/).
+- **[SinaEstavi/leakveil](https://github.com/SinaEstavi/leakveil)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Offline `.env` read firewall, value-free key inspector (`leakveil keys` + `SKILL.md`), cross-harness guard hooks, and read-only forensic transcript secret auditor for Claude Code, Codex CLI, Gemini CLI, and Cursor. Companion hub at [sinaestavi.com/lab/leakveil/](https://sinaestavi.com/lab/leakveil/).
+- **[SinaEstavi/mcp-replay-ci](https://github.com/SinaEstavi/mcp-replay-ci)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Deterministic Model Context Protocol (`2025-11-25` + `--experimental-spec 2026-07-28`) Streamable-HTTP & `stdio` cassette recorder, pre-disk split-SSE secret redactor, and 6-fault transport chaos CI harness (`58/58` tests). Companion hub at [sinaestavi.com/lab/mcp-replay-ci/](https://sinaestavi.com/lab/mcp-replay-ci/).
+- **[SinaEstavi/model-abi-diff](https://github.com/SinaEstavi/model-abi-diff)** (`TypeScript` · `Zero runtime deps` · `MIT`) — Offline static compatibility scanner with 64 dated provenance-backed heuristics diffing JSON Schemas, MCP tool manifests, and structured-output requests across OpenAI, Anthropic, and Google Gemini (`REJECT` / `SILENT_STRIP` / `UNKNOWN`, SARIF 2.1.0, DoS-hardened `62/62` tests). Companion hub at [sinaestavi.com/lab/model-abi-diff/](https://sinaestavi.com/lab/model-abi-diff/) and browser lab at [sinaestavi.com/lab/tools/schema-validator/](https://sinaestavi.com/lab/tools/schema-validator/).
 
-### Interactive Browser Instruments
-- **[BridgeHQ121/estavi-co-uk](https://github.com/BridgeHQ121/estavi-co-uk)** (`TypeScript` · `Astro` · `Cloudflare Workers` · `MIT`) — Source repository for the zero-backend client-side engineering instruments (multilingual token economics, visual scalar autograd, RFC-6962 Merkle proof verification, and structured-output schema diagnostics), served live at [sinaestavi.com/lab/tools/](https://sinaestavi.com/lab/tools/).
+### Interactive Zero-Backend Browser Instruments
+Live at [sinaestavi.com/lab/tools/](https://sinaestavi.com/lab/tools/) — strict CSP (`connect-src 'none'` on private diff tools), zero telemetry, zero uploads:
+- [Invisible Unicode Diff](https://sinaestavi.com/lab/tools/unicode-diff/) · [Prompt Cache Breakpoint Diff](https://sinaestavi.com/lab/tools/cache-diff/) · [Cross-Provider Schema Validator](https://sinaestavi.com/lab/tools/schema-validator/) · [Multilingual Token Economics](https://sinaestavi.com/lab/tools/token-cost/) · [Visual Scalar Autograd](https://sinaestavi.com/lab/tools/neural-autograd/) · [RFC-6962 Merkle Proof Verifier](https://sinaestavi.com/lab/tools/merkle-verifier/)
 
 ### Engineering Principles
 - **Local-first and zero-telemetry:** Every CLI runs offline by default without hidden analytics, mandatory sign-up flows, or proxy lock-in.
